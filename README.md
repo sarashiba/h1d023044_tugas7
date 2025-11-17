@@ -81,12 +81,11 @@ Aplikasi ini menggunakan **Shared Preferences** untuk mengelola sesi pengguna se
 
 ## Screenshot tampilan
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/6a5817cb-d031-420d-89de-5e64480f234d" width="45%" />
-  <img src="https://github.com/user-attachments/assets/5e08ed34-874c-4f20-b513-cd684c7ec73f" width="45%" />
-  <img src="https://github.com/user-attachments/assets/f6cb733b-ed8f-4a74-91c4-7146bc354bc6" width="45%" />
-  <img src="https://github.com/user-attachments/assets/db185ba6-41cf-4129-9a35-08cbe6d5bc4c" width="45%" />
+  <img src="https://github.com/user-attachments/assets/6a5817cb-d031-420d-89de-5e64480f234d" width="200" />
+  <img src="https://github.com/user-attachments/assets/5e08ed34-874c-4f20-b513-cd684c7ec73f" width="200" />
+  <img src="https://github.com/user-attachments/assets/f6cb733b-ed8f-4a74-91c4-7146bc354bc6" width="200" />
+  <img src="https://github.com/user-attachments/assets/db185ba6-41cf-4129-9a35-08cbe6d5bc4c" width="200" />
 </div>
-
 
 ---
 
